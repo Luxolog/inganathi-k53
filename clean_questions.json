@@ -2284,17 +2284,17 @@
     {
       "id": 157,
       "category": "road_signs",
-      "question": "This sign tells road users that….?",
+      "question": "This sign warns you...",
       "options": [
-        "A portion of the road is temporary closed to traffic.",
-        "The road is closed to traffic permanently",
-        "They are approaching a temporary dead end"
+        "The road is uneven",
+        "There are speed humps in the road",
+        "There are potholes in the road"
       ],
-      "correct": 0,
-      "correctLetter": "A",
+      "correct": 1,
+      "correctLetter": "B",
       "answerStatus": "diagram_dependent_provisional_inference",
       "diagramImages": [
-        "assets/road-signs/q158-1.png"
+        "assets/road-signs/q120-1.png"
       ]
     },
     {
