@@ -942,14 +942,14 @@
       "signNumber": 84
     },
     {
-      "category": "Temporary",
-      "name": "Temporary road closure",
-      "meaning": "The road is temporarily closed at this point. Slow down and use any detour indicated.",
+      "category": "Road Signs",
+      "name": "Speed hump warning",
+      "meaning": "There are speed humps in the road",
       "images": [
-        "assets/road-signs/q158-1.png"
+        "assets/road-signs/q120-1.png"
       ],
       "questionId": 157,
-      "studyPoint": "The road is temporarily closed at this point. Slow down and use any detour indicated.",
+      "studyPoint": "There are speed humps in the road",
       "signNumber": 85
     },
     {
